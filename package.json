@@ -1,8 +1,7 @@
 {
-  "name": "nextjs-frontend-demo",
+  "name": "medicative",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "AI-Powered Healthcare Coordination System",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -10,7 +9,7 @@
     "start": "next start",
     "typecheck": "tsc --noEmit"
   },
-  "keywords": [],
+  "keywords": ["healthcare-coordination", "sdg-3", "universal-health-coverage", "heath", "heathcare", "heathcare-ai"],
   "dependencies": {
     "next": "^16.5.0",
     "react": "^19.3.1",
