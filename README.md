@@ -19,7 +19,7 @@
 |---|---|---|
 | **Live Frontend Prototype** | Static Next.js UI (Vercel) | [medicative-health.vercel.app](https://medicative-health.vercel.app/) |
 | **Lean Canvas / Pitch Deck** | Google Drive PDF | [drive.google.com/file/d/1fj6oTf8V3aIzKGQrpuc4W7q1Fh33Ujw8/view](https://drive.google.com/file/d/1fj6oTf8V3aIzKGQrpuc4W7q1Fh33Ujw8/view) |
-| **3-Minute Video Pitch** | YouTube | `[Add YouTube Video Link] (TODO)` |
+| **3-Minute Video Pitch** | YouTube | [youtu.be/YCebZopF7wY](https://youtu.be/YCebZopF7wY) |
 | **Project Specification** | Repository Documentation | [PROJECT.md](./PROJECT.md) |
 
 ---
