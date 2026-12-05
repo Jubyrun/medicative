@@ -96,6 +96,8 @@ Medicative connects independent regional hospitals into a shared digital network
 - **`/pharmacy/` & `/pharmacy/status/` — Hospital Pharmacy:** Search verified hospital pharmacy stock with prescription requirement badges, submit medicine orders, and track pharmacist review.
 - **`/education/` — Health & Safety:** Clinician-reviewed preventive care and patient safety guides (`EN`/`BN`), pre-travel/medication checklists, and emergency **999** guidance.
 - **`/feedback/` & `/feedback/status/` — Feedback & Reviews:** Submit hospital reviews, complaints, or patient safety reports and look up message resolution status.
+- **`/terms-and-conditions/` — Terms & Conditions:** View the terms and conditions for using the Medicative platform.
+- **`/privacy-policy/` — Privacy Policy:** View the privacy policy regarding user data and information security.
 
 #### B. Hospital Staff Workspace (`StaffShell`)
 - **`/staff/login/` — Staff Sign-In:** Prototype entry point into the Northfield Community Hospital administrator workspace.
@@ -117,48 +119,56 @@ nextjs-frontend-demo/
 ├── PROJECT.md                      # Full product specification, SDG alignment, and roadmap
 ├── README.md                       # Aethermind Round 1 documentation
 ├── next.config.mjs                 # Next.js config (optional STATIC_EXPORT=1 static export)
-├── package.json                    # Dependencies (Next.js 16.5, React 19.3, TypeScript)
+├── package.json                    # Project dependencies and scripts
 ├── package-lock.json               # npm lockfile
 ├── tsconfig.json                   # TypeScript configuration (@/* -> ./src/*)
+├── next-env.d.ts                   # Generated Next.js TypeScript declarations
 └── src/
-    ├── app/                        # Next.js App Router (29 pages)
+    ├── app/                        # Next.js App Router
     │   ├── layout.tsx              # Root HTML layout and metadata
     │   ├── page.tsx                # Public Care Directory (/)
-    │   ├── navigator/              # AI Healthcare Navigator (/navigator/)
+    │   ├── navigator/              # AI Healthcare Navigator (/navigator)
     │   ├── appointments/status/    # Appointment request status tracker
-    │   ├── laboratories/           # Lab test directory & status tracker
+    │   ├── laboratories/           # Lab directory and request status
+    │   │   └── status/             # Laboratory request tracker
     │   ├── blood/                  # Blood bank availability directory
-    │   ├── ambulances/             # Ambulance directory & request tracker
-    │   ├── beds/                   # Bed availability & reservation tracker
-    │   ├── pharmacy/               # Hospital pharmacy catalog & order tracker
-    │   ├── education/              # Clinician-reviewed health & safety guides
-    │   ├── feedback/               # Patient feedback, safety reports & status lookup
-    │   └── staff/                  # Hospital Staff Portal (14 routes)
-    │       ├── login/              # Staff workspace sign-in
-    │       ├── appointments/       # Outpatient request queue
+    │   ├── ambulances/             # Ambulance directory and request status
+    │   │   └── status/
+    │   ├── beds/                   # Bed availability and reservation status
+    │   │   └── status/
+    │   ├── pharmacy/               # Hospital pharmacy catalog and order status
+    │   │   └── status/
+    │   ├── education/              # Health and safety guidance
+    │   ├── feedback/               # Patient feedback and review status
+    │   │   └── status/
+    │   ├── terms-and-conditions/   # Terms & Conditions (/terms-and-conditions)
+    │   ├── privacy-policy/         # Privacy Policy (/privacy-policy)
+    │   └── staff/                  # Hospital Staff Portal
+    │       ├── login/              # Staff sign-in prototype
+    │       ├── appointments/       # Patient appointment queue
     │       ├── referrals/          # Cross-hospital referral coordination
-    │       ├── nurses/             # Nurse roster & shift management
-    │       ├── resources/          # Doctor schedules, capacity & equipment
-    │       ├── lab-orders/         # Lab test queue
+    │       ├── nurses/             # Nurse roster and shift management
+    │       ├── resources/          # Doctor schedules and hospital resources
+    │       ├── lab-orders/         # Laboratory request queue
     │       ├── ambulance-requests/ # Ambulance request queue
-    │       ├── beds/               # Bed operations & ward inventory
+    │       ├── beds/               # Bed operations and ward inventory
     │       ├── medicine-orders/    # Pharmacy order verification queue
-    │       ├── feedback/           # Patient safety & review moderation
+    │       ├── feedback/           # Patient safety and review moderation
     │       ├── case-records/       # Consent-gated case record list
-    │       ├── case-record/        # Case record detail & audited access log
-    │       ├── operations/         # Incidents, policies, training & settlements
-    │       └── assistant/          # Bounded AI operations briefing & audit log
+    │       ├── case-record/        # Case record detail and access audit
+    │       ├── operations/         # Incidents, policies, training and settlements
+    │       └── assistant/          # Bounded staff AI prototype
     ├── components/
-    │   ├── PublicShell.tsx         # Public topbar, mobile drawer, bottom tabbar & footer
-    │   ├── StaffShell.tsx          # Hospital staff navigation shell & mobile drawer
-    │   ├── SiteFooter.tsx          # Network footer with 999 notice & helpline
-    │   └── TypingSearchInput.tsx   # Animated placeholder search input
+    │   ├── PublicShell.tsx         # Public navigation, drawer, tab bar and footer
+    │   ├── StaffShell.tsx          # Hospital staff navigation shell
+    │   ├── SiteFooter.tsx          # Shared network footer and legal links
+    │   └── TypingSearchInput.tsx   # Animated search placeholder input
     ├── data/
-    │   └── networkData.ts          # Illustrative regional seed data (5 districts)
+    │   └── networkData.ts          # Illustrative regional seed data
     ├── lib/
-    │   └── workflowState.ts        # Client-side sessionStorage helpers for demo flows
+    │   └── workflowState.ts        # Browser sessionStorage workflow helpers
     └── styles/
-        └── app.css                 # Custom responsive CSS design system
+        └── app.css                 # Shared responsive CSS design system
 ```
 
 *(Note: Static assets are not required in `public/` at this stage; UI icons use lightweight inline SVGs for fast loading on low-bandwidth regional connections.)*
@@ -301,8 +311,3 @@ flowchart LR
 This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for full details.
 
 Copyright (c) 2026 **Sadiq Ahmed** & **Team Arcturus**.
-
-## Legal
-
-- [Terms &amp; Conditions](https://medicative-health.vercel.app/terms-and-conditions/)
-- [Privacy Policy](https://medicative-health.vercel.app/privacy-policy/)
