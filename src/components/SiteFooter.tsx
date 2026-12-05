@@ -59,6 +59,11 @@ export default function SiteFooter({ note = 'Healthcare coordination, built arou
 
             <div className="footer-bottom">
                 <span>All bookings and clinical services require confirmation by the responsible hospital.</span>
+                <nav className="footer-legal" aria-label="Legal links">
+                    <Link href="/terms-and-conditions/">Terms &amp; Conditions</Link>
+                    <span aria-hidden="true">·</span>
+                    <Link href="/privacy-policy/">Privacy Policy</Link>
+                </nav>
                 <span className="footer-location">BANGLADESH <span>·</span> CARE NETWORK</span>
             </div>
         </footer>

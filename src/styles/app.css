@@ -1402,6 +1402,24 @@ textarea::placeholder {
     color: var(--coral);
 }
 
+.footer-legal {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-legal a {
+    color: #596961;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.footer-legal a:hover,
+.footer-legal a:focus-visible {
+    color: var(--green-dark);
+    text-decoration: underline;
+}
+
 /* Workflow Status & Login Pages */
 .workflow-main {
     width: min(760px, 92%);
@@ -2908,7 +2926,7 @@ textarea::placeholder {
     .staff-request:hover,
     .nurse-card:hover,
     .referral-card:hover {
-        transform: translateY(-2px);
+               transform: translateY(-2px);
         border-color: #cad8cd;
         box-shadow: 0 8px 22px rgba(18, 48, 38, .07);
     }

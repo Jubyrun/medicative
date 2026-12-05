@@ -301,3 +301,8 @@ flowchart LR
 This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for full details.
 
 Copyright (c) 2026 **Sadiq Ahmed** & **Team Arcturus**.
+
+## Legal
+
+- [Terms &amp; Conditions](https://medicative-health.vercel.app/terms-and-conditions/)
+- [Privacy Policy](https://medicative-health.vercel.app/privacy-policy/)
